@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Shaikh Arefin Zaman
 
-<!--
-**ArefinZaman-dev/ArefinZaman-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **CSE Student** | 💻 **Aspiring Web Developer** | 💡 Passionate about building intelligent and modern web solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech Stack
+- **Languages:** C, C++, Python, JavaScript  
+- **Web Technologies:** HTML, CSS 
+- **Database:** MySQL  
+- **Currently Exploring:** React.js 
+
+---
+
+### 🌱 About Me
+I’m a Computer Science student with a strong interest in **web development** and **software engineering**.  
+I enjoy learning new technologies, solving problems, and turning ideas into real-world applications.  
+Currently, I’m building projects to strengthen my frontend and backend development skills.
+
+---
+
+### 📫 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/shaikh-arefin-zaman-626840390)  
+- 📧 [arefinzamandev@gmail.com](mailto:arefinzamandev@gmail.com)
+
+---
+
+⭐ *“Code with logic, design with purpose, and build for impact.”*
